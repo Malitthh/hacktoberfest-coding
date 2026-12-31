@@ -1,74 +1,44 @@
-#### Steps for contribution
+# Contributing
 
-1. Fork the repo
+Thank you for helping. A small pull request is the easiest to review, and one program is enough.
 
-2. Clone the forked repo into your local machine <br>
-``` bash 
-$ git clone https://github.com/your_username/hacktoberfest-coding.git
-```
+1. Fork this repository on GitHub.
+2. Clone your fork, with your own user name in the address: `git clone https://github.com/<your-user-name>/hacktoberfest-coding.git`
+3. Go into the folder and create a branch: `git checkout -b my-change`
+4. Make your change. For a new program, follow "Write your first program" in the [README](README.md).
+5. Run `.\mvnw.cmd verify` on Windows, or `./mvnw verify` on macOS and Linux. It must end with `BUILD SUCCESS`.
+6. Commit: `git add .` and then `git commit -m "feat: add a leap year program"`
+7. Push: `git push origin my-change`
+8. Open a pull request from your branch to `master` of this repository.
 
-3. cd to the repo
-```bash
- $ cd hacktoberfest-coding 
- ```
+If you add a test, change the numbers in the README and in the [test strategy](docs/TEST-STRATEGY.md) too.
 
-4. Create a branch
-```bash
-    $ git checkout -b mybranch
-```
+## Ideas that fit
 
-5. Open the repo code using any IDE/text-editors
+A program answers a question that people have in daily life, or shows one idea of Java. It has tests, and an example that works. If the toolbox has something close to it, make that better.
 
-6. Please include your code under the "src/main/java" folder and your tests under the "src/test/java" folder. Write any code related to your desired topic.
+During Hacktoberfest, sign up on [hacktoberfest.com](https://hacktoberfest.com) first, so that your pull request counts.
 
-7. Add, Commit and Push the changes to your forked repo
-``` bash
-$ git add .
+## Names
 
-$ git commit -m "your commit message"
+| What | How | Example |
+| --- | --- | --- |
+| Package | one word in small letters | `money` |
+| Class, record, interface, enum | a noun, each word with a capital letter | `ElectricityBill` |
+| Method | a verb or a question, the first word in small letters | `describe`, `isPrime` |
+| Variable | what it holds, the first word in small letters | `inThisBlock` |
+| Constant | capital letters with `_` | `TAX_PER_UNIT` |
+| Test class | the class with `Test` at the end | `CoinsTest` |
+| Program | small letters with `-` | `electricity-bill` |
 
-$ git push origin mybranch
-```
+More about the style is in the [code guide](docs/CODE-GUIDE.md). A tool checks most of it.
 
-8. Create a pull request from `mybranch` of your forked repo to `main` branch of this(upstream) repo.
+## Commit messages
 
-<br>
+Start with one of these words, then say what you did:
 
-
-#### Naming Conventions
-Name the packages, classes, interfaces, variables, methods following the convention.
-<br><br>
-<div class="otable-w1">
-<table class="otable-w2 otable-tech-basic">    <thead>         <tr>             <th>       <a name="15405" id="15405"></a>            Identifier Type</th>             <th> <a name="15407" id="15407"></a>            Rules for Naming</th>             <th><a name="15409" id="15409"></a>            Examples</th>         </tr>  </thead><tbody>       <tr>             <td>             <p><a name="28840" id="28840"></a> Packages</td>             <td><a name="34793" id="34793"></a> Package names should be unique and descriptive. It's best to choose a name that is relevant to the functionality or purpose of the package. The name should be all lowercase, without spaces, and can include hyphens, underscores, or letters.</p>             <p><a name="28865" id="28865"></a> Packages are versioned using Semantic Versioning (SemVer). A typical versioning format is MAJOR.MINOR.PATCH, where MAJOR represents breaking changes, MINOR represents new features without breaking changes, and PATCH represents bug fixes and patches.</td>             <td><a name="34962" id="34962"></a> lodash</p>             <p><a name="34966" id="34966"></a> axios</p>             <p><a name="34967" id="34967"></a></p>             <p><a name="28894" id="28894"></a> express</td>         </tr>         <tr>             <td><a name="15411" id="15411"></a> Classes</td>             <td><a name="15413" id="15413"></a> Class names should start with a capital letter and use Pascal case. Pascal case means the first letter of each word is capitalized, and there are no spaces or underscores between words.</td>             <td><a name="15415" id="15415"></a> class Person             <br>             class Cars</td>         </tr>         <tr>             <td><a name="15417" id="15417"></a> Interfaces</td>             <td><a name="15419" id="15419"></a> Interface names should start with a capital letter and use Pascal case. Pascal case means the first letter of each word is capitalized, and there are no spaces or underscores between words.</td>             <td><a name="15421" id="15421"></a> interface Animal             <br>             interface Humans</td>         </tr>         <tr>             <td><a name="15423" id="15423"></a> Methods</td>             <td><a name="15425" id="15425"></a> Method names should be written in camel case, starting with a lowercase letter. Camel case means the first letter of the method name is in lowercase, and each subsequent word starts with an uppercase letter, without any spaces or underscores.</td>             <td><a name="15427" id="15427"></a> startEngine()             <br>             brake()             <br>             accelerate(speed)</td>         </tr>         <tr>             <td><a name="15429" id="15429"></a> Variables</td>             <td><a name="34851" id="34851"></a> Variable names should be written in camel case, starting with a lowercase letter. Camel case means the first letter of the variable name is in lowercase, and each subsequent word starts with an uppercase letter, without any spaces or underscores. ariable names should be descriptive and indicate the purpose of the data they are storing. Use meaningful names that reflect the content of the variable. Avoid using reserved keywords (e.g., function, class, let, const, etc.) as variable names. </td>             <td><a name="15434" id="15434"></a> const firstName = 'John';             <br>             let age = 30;             <br>            var isStudent = true; </td>         </tr>
-
-</code></pre></div></td>         </tr>         <tr>                      </tr>     </tbody> </table>  </div></div>    <!-- CN15v0 -->
-
-#### Commit Format
-
-When you commit follow this if possible, 
-
-`type : Description`
-
-`git commit -m "tests:added a new test"`
-
-few types,
-
-`feat:` when relates to features
-
-`fix:` when relates to bug fixes
-
-`docs:` when relates to documentation
-
-`style:` when relates to style
-
-`refactor:` when relates to code refactoring
-
-`test:` when relates to test files
-
-`revert:` when relates to revert
-
-Reference: 
-
-https://www.w3schools.com/java/
-
-https://dev.java/learn/getting-started/
+- `feat:` a new program or a new ability
+- `fix:` a bug is gone
+- `test:` only tests
+- `docs:` only texts
+- `refactor:` better code that does the same

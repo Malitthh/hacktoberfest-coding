@@ -1,1 +1,19 @@
-/target/
+# Build output and reports
+target/
+test-output/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Local settings and system files
+.env
+.DS_Store
+Thumbs.db
+
+# What the note program writes
+notes.txt
